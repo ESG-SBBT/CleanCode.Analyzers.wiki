@@ -1,6 +1,7 @@
 ## Prefer local functions
-**Goal:** 
+**Goals:** 
 * Follow Stepdown Rule of functions
+* Limit visibility of functions
 
 **Preconditions:**
 * Class with at least 2 public/protected methods
